@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+         body{
+            font-family: Arial, sans-serif;
+            background-color: rgb(0, 0, 0);
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2{
+            text-align: center;
+            color: rgb(0, 0, 0);
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Simple Average Calculator</h2>
+    <p>Score 1</p>
+    <input type="text" id="score1">
+
+    <p>Score 2</p>
+    <input type="text" id="score2">
+
+    <button py-click="compute_average" name="compute">
+        Compute
+    </button>
+    <p>Average: <span id="average"></span></p>
+    <p>Pass or Fail <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
